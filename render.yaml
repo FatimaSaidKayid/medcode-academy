@@ -1,0 +1,17 @@
+# One-click deploy on https://render.com  (New > Blueprint > pick this repo)
+services:
+  - type: web
+    name: medcode-academy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: WHO_CLIENT_ID
+        sync: false
+      - key: WHO_CLIENT_SECRET
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ALLOWED_ORIGIN
+        value: "*"

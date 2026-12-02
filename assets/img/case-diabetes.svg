@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" font-family="Arial,Helvetica,sans-serif"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9eeff"/><stop offset="1" stop-color="#f5fbff"/></linearGradient></defs>
+<rect width="240" height="220" fill="url(#g)"/><rect y="188" width="240" height="32" fill="#c5def4"/>
+<ellipse cx="100" cy="94" rx="31" ry="34" fill="#5a4a42"/><circle cx="100" cy="58" r="14" fill="#5a4a42"/>
+<path d="M36 220C40 172 68 150 100 150s60 22 64 70z" fill="#1fa39a"/>
+<rect x="90" y="126" width="20" height="28" rx="8" fill="#f2c9a0"/>
+<ellipse cx="100" cy="102" rx="27" ry="31" fill="#f2c9a0"/>
+<path d="M72 98C72 66 128 66 128 98 118 80 84 80 72 98z" fill="#5a4a42"/>
+<circle cx="90" cy="104" r="2.6" fill="#2b2b3a"/><circle cx="110" cy="104" r="2.6" fill="#2b2b3a"/>
+<path d="M84 96q6-4 12 0M104 96q6-4 12 0" stroke="#5a4a42" stroke-width="2" fill="none"/>
+<ellipse cx="100" cy="121" rx="5" ry="3.6" fill="#b5524a"/>
+<circle cx="83" cy="114" r="5" fill="#f4a9a0" opacity=".5"/><circle cx="117" cy="114" r="5" fill="#f4a9a0" opacity=".5"/>
+<path d="M150 172Q160 142 134 128" stroke="#f2c9a0" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M122 106h20l-3 30h-14z" fill="#cdeaff" fill-opacity=".85" stroke="#4a9ee0" stroke-width="2"/><path d="M124.5 120h15l-1.6 16h-11.8z" fill="#6cc0f5" opacity=".8"/>
+<circle cx="125" cy="128" r="6" fill="#f2c9a0"/>
+<rect x="172" y="58" width="54" height="86" rx="11" fill="#12306b"/><rect x="178" y="66" width="42" height="34" rx="5" fill="#d9f3e6"/>
+<text x="199" y="88" text-anchor="middle" font-size="20" font-weight="800" fill="#d63a3a">280</text><text x="199" y="97" text-anchor="middle" font-size="6.5" fill="#355">mg/dL</text>
+<circle cx="199" cy="118" r="8" fill="#2f6fdf"/><rect x="192" y="44" width="14" height="16" rx="2" fill="#fff" stroke="#9bb3c9"/>
+<path d="M199 14C199 14 190 26 190 32a9 9 0 0018 0C208 26 199 14 199 14z" fill="#e0343f"/>
+<path d="M176 156h36v38a6 6 0 01-6 6h-24a6 6 0 01-6-6z" fill="#d6efff" stroke="#4a9ee0" stroke-width="2"/><path d="M178 170h32v24a4 4 0 01-4 4h-24a4 4 0 01-4-4z" fill="#6cc0f5" opacity=".7"/><path d="M212 164q14 2 12 16t-12 14" stroke="#4a9ee0" stroke-width="3" fill="none"/></svg>

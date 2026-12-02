@@ -1,0 +1,10 @@
+{
+  "name": "medcode-academy",
+  "version": "4.0.0",
+  "description": "MedCode Academy — ICD-10 learning site with a WHO ICD API proxy",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server/server.js" },
+  "dependencies": { "cors": "^2.8.5", "dotenv": "^16.4.5", "express": "^4.21.2" }
+}

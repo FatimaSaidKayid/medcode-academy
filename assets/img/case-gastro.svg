@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" font-family="Arial,Helvetica,sans-serif"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0d2"/><stop offset="1" stop-color="#fffaf0"/></linearGradient></defs>
+<rect width="240" height="220" fill="url(#g)"/><rect y="196" width="240" height="24" fill="#fbe3b5"/>
+<path d="M60 220C62 162 82 138 105 138s43 24 45 82z" fill="#f5b942"/>
+<rect x="95" y="124" width="20" height="18" rx="7" fill="#f6d0ae"/>
+<circle cx="72" cy="94" r="7" fill="#f6d0ae"/><circle cx="138" cy="94" r="7" fill="#f6d0ae"/>
+<ellipse cx="105" cy="94" rx="34" ry="36" fill="#f6d0ae"/>
+<path d="M75 82C77 58 133 58 135 82 123 68 87 68 75 82z" fill="#8a5a3b"/><path d="M96 58q6-14 12-2 6-10 10 4" stroke="#8a5a3b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="92" cy="98" r="3.4" fill="#2b2b3a"/><circle cx="118" cy="98" r="3.4" fill="#2b2b3a"/>
+<path d="M85 90l13-5M125 90l-13-5" stroke="#8a5a3b" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M97 119Q105 111 113 119" stroke="#b5524a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<circle cx="82" cy="110" r="6" fill="#f08a8a" opacity=".5"/><circle cx="128" cy="110" r="6" fill="#f08a8a" opacity=".5"/>
+<path d="M143 66c0 0-5 7-5 10a5 5 0 0010 0c0-3-5-10-5-10z" fill="#6cc0f5"/>
+<circle cx="91" cy="180" r="10" fill="#f6d0ae"/><circle cx="119" cy="180" r="10" fill="#f6d0ae"/>
+<path d="M78 166q-6 4-6 10M132 166q6 4 6 10" stroke="#c98a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="20" y="38" width="16" height="76" rx="8" fill="#fff" stroke="#9ab3c9" stroke-width="2"/><rect x="26" y="50" width="4" height="64" rx="2" fill="#e0343f"/><circle cx="28" cy="120" r="11" fill="#e0343f"/>
+<path d="M38 52h6M38 64h6M38 76h6M38 88h6" stroke="#9ab3c9" stroke-width="2"/><text x="48" y="58" font-size="12" font-weight="800" fill="#d63a3a">39°</text>
+<path d="M162 150h52l-6 48h-40z" fill="#5fb3e6" stroke="#2f86bd" stroke-width="2"/><ellipse cx="188" cy="150" rx="26" ry="6" fill="#8fd0f5" stroke="#2f86bd" stroke-width="2"/><path d="M166 150q22-30 44 0" stroke="#2f86bd" stroke-width="3" fill="none"/>
+<path d="M190 60l-6 0-3 30h18l-3-30z" fill="#d6f1ff" stroke="#4a9ee0" stroke-width="2"/><text x="190" y="82" text-anchor="middle" font-size="7" font-weight="800" fill="#2f86bd">ORS</text></svg>

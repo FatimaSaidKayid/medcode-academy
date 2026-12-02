@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123b86"/><stop offset="1" stop-color="#071d49"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65b5ff"/><stop offset="1" stop-color="#2f6fdf"/></linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8be7e8"/><stop offset="1" stop-color="#35c5cf"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="230" r="170" fill="#2f6fdf" opacity=".13" filter="url(#shadow)"/>
+  <circle cx="256" cy="226" r="157" fill="none" stroke="#7ebcff" stroke-opacity=".16" stroke-width="3"/>
+  <path d="M256 76c-83 0-150 67-150 150s67 150 150 150 150-67 150-150S339 76 256 76Z" fill="none" stroke="url(#blue)" stroke-width="8" opacity=".48"/>
+  <!-- medical cross -->
+  <path d="M226 119h60a14 14 0 0 1 14 14v45h45a14 14 0 0 1 14 14v60a14 14 0 0 1-14 14h-45v45a14 14 0 0 1-14 14h-60a14 14 0 0 1-14-14v-45h-45a14 14 0 0 1-14-14v-60a14 14 0 0 1 14-14h45v-45a14 14 0 0 1 14-14Z" fill="#fff"/>
+  <!-- open book / learning base -->
+  <path d="M91 351c59-27 111-21 165 10 54-31 106-37 165-10v69c-58-25-111-20-165 11-54-31-107-36-165-11Z" fill="none" stroke="url(#teal)" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M256 361v69" stroke="url(#teal)" stroke-width="11" stroke-linecap="round"/>
+  <path d="m130 382 25-7m-25 28 25-7m202-14 25 7m-25 21 25 7" stroke="#d9f7fa" stroke-width="7" stroke-linecap="round" opacity=".85"/>
+  <circle cx="256" cy="465" r="5" fill="#65b5ff" opacity=".9"/>
+</svg>
